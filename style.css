@@ -1,0 +1,91 @@
+   * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+
+      form {
+        background-color: #fff;
+        padding: 20px 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        width: 320px;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+
+      input[type="text"],
+      textarea {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+      }
+
+      /* Focus effect for text input and textarea */
+      input[type="text"]:focus,
+      textarea:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+        outline: none;
+      }
+
+      .gender,
+      .interests {
+        margin-bottom: 15px;
+      }
+
+      .gender label,
+      .interests label {
+        font-weight: normal;
+        margin-right: 10px;
+      }
+
+      .buttons {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      input[type="submit"],
+      input[type="reset"] {
+        padding: 8px 16px;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        background-color: #007bff;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+
+      input[type="reset"] {
+        background-color: #dc3545;
+      }
+
+      /* Hover effects for buttons */
+      input[type="submit"]:hover {
+        background-color: #0056b3;
+      }
+
+      input[type="reset"]:hover {
+        background-color: #b02a37;
+      }

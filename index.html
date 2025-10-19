@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <form>
+      <h2>User Information Form</h2>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+      <div class="gender">
+        <label>Gender:</label>
+        <label><input type="radio" name="gender" value="male" /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </div>
+
+      <div class="interests">
+        <label>Interests:</label>
+        <label><input type="checkbox" name="interests" value="coding" /> Coding</label>
+        <label><input type="checkbox" name="interests" value="music" /> Music</label>
+        <label><input type="checkbox" name="interests" value="sports" /> Sports</label>
+      </div>
+
+      <label for="comments">Additional Comments:</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Write something..."></textarea>
+
+      <div class="buttons">
+        <input type="submit" value="Submit" />
+        <input type="reset" value="Cancel" />
+      </div>
+    </form>
+  </body>
+</html>
